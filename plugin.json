@@ -1,0 +1,9 @@
+{
+  "$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+  "name": "nexus.piroamstats",
+  "version": "0.1.0",
+  "title": "Pi Roam Stats",
+  "description": "Model usage, token, cache, timing, and cost analytics across every session on this Pi.",
+  "icon": "description",
+  "requires": ["pi.layout", "pi.sessions", "pi.transcript", "pi.providers", "pi.coding"]
+}
